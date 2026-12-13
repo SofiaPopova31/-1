@@ -1,1 +1,98 @@
+Лабораторная работа №1
 
+задание 1
+print ('введите x')
+x=float(input())
+import math as m
+y=(2.1+(m.sqrt((10.5*(m.sin(x)**2))))/7)/(2-m.log2(abs(x)))
+print (f"{y:.3f}")
+
+задание 2
+a=int(input('введите число месяца 1-12:'))
+months = ['January','February', 'March','April', 'May', 'June','July', 'August', 'September', 'October', 'November', 'December']
+if 1<=a<=12:
+    print(months[a-1])
+else:
+    print('введите число от 1 до 12')
+
+задание 3
+import math as m
+a=float(input('введите a'))
+x=m.sin(a)+m.tan(a)
+if a*x>=1:
+    y=(m.log(abs(x+a**2)))/(x-a)
+elif -1<a*x<1:
+    y=(m.exp(x/a))+(x**(a/3))
+else:
+    y=2*a*((m.cos(x))**2)+(3*x**2)
+print(f'{y=:.3f}')
+
+задание 4
+x=float(input('введите x'))
+y=float(input('введите y'))
+a=True
+if x>1:
+    a=False
+else:
+    if y<0:
+         a=False
+    else:
+        if y<2*x**2:
+             a=False
+        else:
+            if y>1-x:
+                a=False
+if a==False :
+    print('точка НЕ попала в область')
+else:
+    print('точка попала в область')
+
+задание 5
+x=float(input('введите x'))
+y=float(input('введите y'))
+if x<=1 and y>=0 and y>=2*x**2 and y<=1-x:
+    print("попала в область")
+else:
+    print('точка НЕ попала в область')
+
+лабораторная работа №2
+
+задание 1
+a=float(input('введите число a:'))
+summa=0
+n=1
+while summa<=a:
+    summa=summa+(1/n)
+    n=n+1
+print("наименьшее n=", n-1)
+
+задание2
+n=int(input("Введите натуральное число:"))
+N=0
+while n>0:
+    digit=n%10
+    N=N*10+digit
+    n//=10
+print("число справа налево:",N)
+
+задание 3
+n=int(input("Введите натуральное число:"))
+N = n
+m = 1
+while N > 0:
+    m *= 10
+    N //= 10
+N +=( 2 * m+n)*10+2
+print("число с двойками:",N)
+
+задание 4
+n=input("Введите натуральное число:")
+a = input("Введите цифру а: ")
+r_str = ""
+for digit in n:
+    if digit<=a:
+        r_str+=digit
+if r_str == "":
+    print("Результат равен 0")
+else:
+    print("Результат равен ", int(r_str))
