@@ -1,13 +1,13 @@
 Лабораторная работа №1
 
-задание 1
+
 print ('введите x')
 x=float(input())
 import math as m
 y=(2.1+(m.sqrt((10.5*(m.sin(x)**2))))/7)/(2-m.log2(abs(x)))
 print (f"{y:.3f}")
 
-задание 2
+
 a=int(input('введите число месяца 1-12:'))
 months = ['January','February', 'March','April', 'May', 'June','July', 'August', 'September', 'October', 'November', 'December']
 if 1<=a<=12:
